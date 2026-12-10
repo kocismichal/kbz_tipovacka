@@ -1,6 +1,6 @@
 {
   "sezona": "2026/27",
-  "aktualizovano": "2026-12-08T18:19:54.921Z",
+  "aktualizovano": "2026-12-10T16:58:25.644Z",
   "zdroj": "hokej.cz",
   "zapasy": [
     {
@@ -2351,9 +2351,9 @@
       "datum": "2026-12-08",
       "cas": "",
       "odehrany": true,
-      "domaci_goly": 3,
+      "domaci_goly": 4,
       "hoste_goly": 1,
-      "tretiny": "2:0, 1:0, 0:1",
+      "tretiny": "2:0, 1:0, 1:1",
       "konec": ""
     },
     {
