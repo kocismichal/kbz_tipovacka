@@ -1,6 +1,6 @@
 {
   "sezona": "2026/27",
-  "aktualizovano": "2026-12-12T15:00:04.374Z",
+  "aktualizovano": "2026-12-14T18:30:04.624Z",
   "zdroj": "hokej.cz",
   "zapasy": [
     {
@@ -2838,6 +2838,19 @@
       "konec": ""
     },
     {
+      "id": "2928477",
+      "kolo": 32,
+      "domaci": "Karlovy Vary",
+      "hoste": "Kometa Brno",
+      "datum": "2026-12-30",
+      "cas": "17:00",
+      "odehrany": false,
+      "domaci_goly": null,
+      "hoste_goly": null,
+      "tretiny": "",
+      "konec": ""
+    },
+    {
       "id": "2928474",
       "kolo": 32,
       "domaci": "Litvínov",
@@ -2881,19 +2894,6 @@
       "kolo": 32,
       "domaci": "Olomouc",
       "hoste": "Vítkovice",
-      "datum": "2026-12-30",
-      "cas": "18:00",
-      "odehrany": false,
-      "domaci_goly": null,
-      "hoste_goly": null,
-      "tretiny": "",
-      "konec": ""
-    },
-    {
-      "id": "2928477",
-      "kolo": 32,
-      "domaci": "Karlovy Vary",
-      "hoste": "Kometa Brno",
       "datum": "2026-12-30",
       "cas": "18:00",
       "odehrany": false,
@@ -2981,12 +2981,12 @@
       "konec": ""
     },
     {
-      "id": "2928482",
+      "id": "2928485",
       "kolo": 33,
-      "domaci": "Plzeň",
-      "hoste": "Pardubice",
+      "domaci": "Kometa Brno",
+      "hoste": "Mladá Boleslav",
       "datum": "2027-01-03",
-      "cas": "16:30",
+      "cas": "16:00",
       "odehrany": false,
       "domaci_goly": null,
       "hoste_goly": null,
@@ -2994,12 +2994,12 @@
       "konec": ""
     },
     {
-      "id": "2928485",
+      "id": "2928482",
       "kolo": 33,
-      "domaci": "Kometa Brno",
-      "hoste": "Mladá Boleslav",
+      "domaci": "Plzeň",
+      "hoste": "Pardubice",
       "datum": "2027-01-03",
-      "cas": "17:00",
+      "cas": "16:30",
       "odehrany": false,
       "domaci_goly": null,
       "hoste_goly": null,
@@ -3219,7 +3219,7 @@
       "kolo": 36,
       "domaci": "Mladá Boleslav",
       "hoste": "Litvínov",
-      "datum": "2027-01-15",
+      "datum": "2027-01-14",
       "cas": "17:30",
       "odehrany": false,
       "domaci_goly": null,
