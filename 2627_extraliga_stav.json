@@ -1,164 +1,164 @@
 {
   "sezona": "2026/27",
-  "aktualizovano": "2026-12-08T18:19:55.611Z",
+  "aktualizovano": "2026-12-20T15:00:16.733Z",
   "zdroj": "hokej.cz",
   "zdroj_url": "https://www.hokej.cz/tipsport-extraliga/table",
   "poradi": [
     {
       "tym": "Pardubice",
-      "zapasy": 26,
-      "body": 59
+      "zapasy": 27,
+      "body": 62
     },
     {
       "tym": "Třinec",
-      "zapasy": 26,
+      "zapasy": 27,
       "body": 56
     },
     {
-      "tym": "Kladno",
-      "zapasy": 26,
+      "tym": "Plzeň",
+      "zapasy": 27,
       "body": 45
     },
     {
-      "tym": "Mountfield HK",
-      "zapasy": 26,
-      "body": 42
-    },
-    {
-      "tym": "Plzeň",
-      "zapasy": 26,
-      "body": 42
-    },
-    {
-      "tym": "České Budějovice",
-      "zapasy": 25,
-      "body": 41
+      "tym": "Kladno",
+      "zapasy": 27,
+      "body": 45
     },
     {
       "tym": "Liberec",
-      "zapasy": 25,
-      "body": 40
+      "zapasy": 27,
+      "body": 43
     },
     {
-      "tym": "Sparta Praha",
-      "zapasy": 26,
-      "body": 36
+      "tym": "České Budějovice",
+      "zapasy": 27,
+      "body": 43
+    },
+    {
+      "tym": "Mountfield HK",
+      "zapasy": 27,
+      "body": 42
     },
     {
       "tym": "Karlovy Vary",
-      "zapasy": 25,
-      "body": 35
+      "zapasy": 27,
+      "body": 41
+    },
+    {
+      "tym": "Sparta Praha",
+      "zapasy": 27,
+      "body": 38
     },
     {
       "tym": "Kometa Brno",
-      "zapasy": 25,
-      "body": 35
+      "zapasy": 26,
+      "body": 37
     },
     {
       "tym": "Litvínov",
-      "zapasy": 26,
-      "body": 31
+      "zapasy": 27,
+      "body": 32
     },
     {
       "tym": "Mladá Boleslav",
-      "zapasy": 26,
-      "body": 29
-    },
-    {
-      "tym": "Olomouc",
-      "zapasy": 26,
-      "body": 25
+      "zapasy": 27,
+      "body": 30
     },
     {
       "tym": "Vítkovice",
-      "zapasy": 26,
-      "body": 24
+      "zapasy": 28,
+      "body": 27
+    },
+    {
+      "tym": "Olomouc",
+      "zapasy": 27,
+      "body": 26
     }
   ],
   "statistiky": {
     "Pardubice": {
-      "goly": 100,
-      "obdrzene": 59,
-      "presilovky": 28,
-      "tresty": 261
+      "goly": 102,
+      "obdrzene": 60,
+      "presilovky": 29,
+      "tresty": 270
     },
     "Třinec": {
       "goly": 95,
-      "obdrzene": 65,
+      "obdrzene": 69,
       "presilovky": 21,
-      "tresty": 221
+      "tresty": 229
+    },
+    "Plzeň": {
+      "goly": 70,
+      "obdrzene": 60,
+      "presilovky": 13,
+      "tresty": 186
     },
     "Kladno": {
       "goly": 74,
-      "obdrzene": 70,
+      "obdrzene": 78,
       "presilovky": 16,
-      "tresty": 267
-    },
-    "Mountfield HK": {
-      "goly": 70,
-      "obdrzene": 61,
-      "presilovky": 14,
-      "tresty": 279
-    },
-    "Plzeň": {
-      "goly": 66,
-      "obdrzene": 59,
-      "presilovky": 13,
-      "tresty": 184
-    },
-    "České Budějovice": {
-      "goly": 67,
-      "obdrzene": 66,
-      "presilovky": 22,
-      "tresty": 296
+      "tresty": 278
     },
     "Liberec": {
-      "goly": 77,
-      "obdrzene": 67,
+      "goly": 85,
+      "obdrzene": 71,
       "presilovky": 17,
-      "tresty": 212
+      "tresty": 218
     },
-    "Sparta Praha": {
-      "goly": 65,
-      "obdrzene": 68,
-      "presilovky": 17,
-      "tresty": 306
+    "České Budějovice": {
+      "goly": 70,
+      "obdrzene": 75,
+      "presilovky": 22,
+      "tresty": 372
+    },
+    "Mountfield HK": {
+      "goly": 71,
+      "obdrzene": 63,
+      "presilovky": 14,
+      "tresty": 294
     },
     "Karlovy Vary": {
-      "goly": 55,
-      "obdrzene": 55,
-      "presilovky": 11,
-      "tresty": 233
+      "goly": 63,
+      "obdrzene": 56,
+      "presilovky": 13,
+      "tresty": 239
+    },
+    "Sparta Praha": {
+      "goly": 69,
+      "obdrzene": 71,
+      "presilovky": 17,
+      "tresty": 312
     },
     "Kometa Brno": {
-      "goly": 61,
-      "obdrzene": 66,
-      "presilovky": 6,
-      "tresty": 198
+      "goly": 64,
+      "obdrzene": 68,
+      "presilovky": 7,
+      "tresty": 208
     },
     "Litvínov": {
-      "goly": 54,
-      "obdrzene": 72,
-      "presilovky": 13,
-      "tresty": 251
+      "goly": 56,
+      "obdrzene": 75,
+      "presilovky": 15,
+      "tresty": 255
     },
     "Mladá Boleslav": {
-      "goly": 57,
-      "obdrzene": 80,
+      "goly": 59,
+      "obdrzene": 83,
       "presilovky": 17,
-      "tresty": 268
-    },
-    "Olomouc": {
-      "goly": 55,
-      "obdrzene": 81,
-      "presilovky": 16,
-      "tresty": 301
+      "tresty": 326
     },
     "Vítkovice": {
-      "goly": 56,
-      "obdrzene": 83,
-      "presilovky": 15,
-      "tresty": 238
+      "goly": 65,
+      "obdrzene": 87,
+      "presilovky": 17,
+      "tresty": 255
+    },
+    "Olomouc": {
+      "goly": 58,
+      "obdrzene": 85,
+      "presilovky": 16,
+      "tresty": 305
     }
   }
 }
