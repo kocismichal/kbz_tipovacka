@@ -1,6 +1,6 @@
 {
   "sezona": "2026/27",
-  "aktualizovano": "2026-12-21T16:00:15.738Z",
+  "aktualizovano": "2026-12-22T16:30:16.272Z",
   "zdroj": "hokej.cz",
   "zdroj_url": "https://www.hokej.cz/tipsport-extraliga/table",
   "poradi": [
@@ -11,8 +11,8 @@
     },
     {
       "tym": "Třinec",
-      "zapasy": 28,
-      "body": 59
+      "zapasy": 29,
+      "body": 62
     },
     {
       "tym": "Liberec",
@@ -31,7 +31,7 @@
     },
     {
       "tym": "Plzeň",
-      "zapasy": 28,
+      "zapasy": 29,
       "body": 45
     },
     {
@@ -83,10 +83,10 @@
       "tresty": 278
     },
     "Třinec": {
-      "goly": 100,
-      "obdrzene": 71,
-      "presilovky": 23,
-      "tresty": 235
+      "goly": 105,
+      "obdrzene": 73,
+      "presilovky": 27,
+      "tresty": 258
     },
     "Liberec": {
       "goly": 89,
@@ -107,10 +107,10 @@
       "tresty": 292
     },
     "Plzeň": {
-      "goly": 72,
-      "obdrzene": 63,
-      "presilovky": 13,
-      "tresty": 196
+      "goly": 74,
+      "obdrzene": 68,
+      "presilovky": 15,
+      "tresty": 221
     },
     "Karlovy Vary": {
       "goly": 67,
