@@ -1,6 +1,6 @@
 {
   "sezona": "2026/27",
-  "aktualizovano": "2026-12-22T19:30:16.470Z",
+  "aktualizovano": "2026-12-26T15:00:15.962Z",
   "zdroj": "hokej.cz",
   "zdroj_url": "https://www.hokej.cz/tipsport-extraliga/table",
   "poradi": [
@@ -46,8 +46,8 @@
     },
     {
       "tym": "Sparta Praha",
-      "zapasy": 28,
-      "body": 40
+      "zapasy": 29,
+      "body": 43
     },
     {
       "tym": "Kometa Brno",
@@ -61,7 +61,7 @@
     },
     {
       "tym": "Mladá Boleslav",
-      "zapasy": 28,
+      "zapasy": 29,
       "body": 30
     },
     {
@@ -125,10 +125,10 @@
       "tresty": 249
     },
     "Sparta Praha": {
-      "goly": 73,
-      "obdrzene": 74,
-      "presilovky": 18,
-      "tresty": 324
+      "goly": 77,
+      "obdrzene": 75,
+      "presilovky": 19,
+      "tresty": 341
     },
     "Kometa Brno": {
       "goly": 68,
@@ -143,10 +143,10 @@
       "tresty": 265
     },
     "Mladá Boleslav": {
-      "goly": 60,
-      "obdrzene": 87,
+      "goly": 61,
+      "obdrzene": 91,
       "presilovky": 17,
-      "tresty": 334
+      "tresty": 359
     },
     "Vítkovice": {
       "goly": 68,

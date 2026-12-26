@@ -4688,6 +4688,168 @@
      "tresty": 325
     }
    }
+  },
+  {
+   "datum": "2026-12-26",
+   "aktualizovano": "2026-12-26T15:00:15.962Z",
+   "poradi": [
+    {
+     "tym": "Pardubice",
+     "zapasy": 29,
+     "body": 66
+    },
+    {
+     "tym": "Třinec",
+     "zapasy": 29,
+     "body": 62
+    },
+    {
+     "tym": "Liberec",
+     "zapasy": 29,
+     "body": 49
+    },
+    {
+     "tym": "České Budějovice",
+     "zapasy": 29,
+     "body": 49
+    },
+    {
+     "tym": "Kladno",
+     "zapasy": 29,
+     "body": 46
+    },
+    {
+     "tym": "Mountfield HK",
+     "zapasy": 29,
+     "body": 45
+    },
+    {
+     "tym": "Plzeň",
+     "zapasy": 29,
+     "body": 45
+    },
+    {
+     "tym": "Karlovy Vary",
+     "zapasy": 29,
+     "body": 44
+    },
+    {
+     "tym": "Sparta Praha",
+     "zapasy": 29,
+     "body": 43
+    },
+    {
+     "tym": "Kometa Brno",
+     "zapasy": 28,
+     "body": 37
+    },
+    {
+     "tym": "Litvínov",
+     "zapasy": 29,
+     "body": 35
+    },
+    {
+     "tym": "Mladá Boleslav",
+     "zapasy": 29,
+     "body": 30
+    },
+    {
+     "tym": "Vítkovice",
+     "zapasy": 30,
+     "body": 29
+    },
+    {
+     "tym": "Olomouc",
+     "zapasy": 29,
+     "body": 29
+    }
+   ],
+   "statistiky": {
+    "Pardubice": {
+     "goly": 108,
+     "obdrzene": 66,
+     "presilovky": 30,
+     "tresty": 278
+    },
+    "Třinec": {
+     "goly": 105,
+     "obdrzene": 73,
+     "presilovky": 27,
+     "tresty": 258
+    },
+    "Liberec": {
+     "goly": 92,
+     "obdrzene": 73,
+     "presilovky": 17,
+     "tresty": 249
+    },
+    "České Budějovice": {
+     "goly": 78,
+     "obdrzene": 80,
+     "presilovky": 26,
+     "tresty": 392
+    },
+    "Kladno": {
+     "goly": 78,
+     "obdrzene": 85,
+     "presilovky": 17,
+     "tresty": 298
+    },
+    "Mountfield HK": {
+     "goly": 78,
+     "obdrzene": 69,
+     "presilovky": 15,
+     "tresty": 310
+    },
+    "Plzeň": {
+     "goly": 74,
+     "obdrzene": 68,
+     "presilovky": 15,
+     "tresty": 221
+    },
+    "Karlovy Vary": {
+     "goly": 69,
+     "obdrzene": 60,
+     "presilovky": 14,
+     "tresty": 249
+    },
+    "Sparta Praha": {
+     "goly": 77,
+     "obdrzene": 75,
+     "presilovky": 19,
+     "tresty": 341
+    },
+    "Kometa Brno": {
+     "goly": 68,
+     "obdrzene": 77,
+     "presilovky": 7,
+     "tresty": 226
+    },
+    "Litvínov": {
+     "goly": 61,
+     "obdrzene": 80,
+     "presilovky": 16,
+     "tresty": 265
+    },
+    "Mladá Boleslav": {
+     "goly": 61,
+     "obdrzene": 91,
+     "presilovky": 17,
+     "tresty": 359
+    },
+    "Vítkovice": {
+     "goly": 68,
+     "obdrzene": 92,
+     "presilovky": 19,
+     "tresty": 265
+    },
+    "Olomouc": {
+     "goly": 63,
+     "obdrzene": 91,
+     "presilovky": 17,
+     "tresty": 325
+    }
+   }
   }
  ]
 }
