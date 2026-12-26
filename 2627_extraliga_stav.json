@@ -1,6 +1,6 @@
 {
   "sezona": "2026/27",
-  "aktualizovano": "2026-12-26T18:00:16.364Z",
+  "aktualizovano": "2026-12-26T18:30:16.182Z",
   "zdroj": "hokej.cz",
   "zdroj_url": "https://www.hokej.cz/tipsport-extraliga/table",
   "poradi": [
@@ -11,7 +11,7 @@
     },
     {
       "tym": "Třinec",
-      "zapasy": 29,
+      "zapasy": 30,
       "body": 62
     },
     {
@@ -60,14 +60,14 @@
       "body": 35
     },
     {
+      "tym": "Vítkovice",
+      "zapasy": 31,
+      "body": 32
+    },
+    {
       "tym": "Mladá Boleslav",
       "zapasy": 30,
       "body": 31
-    },
-    {
-      "tym": "Vítkovice",
-      "zapasy": 30,
-      "body": 29
     },
     {
       "tym": "Olomouc",
@@ -83,10 +83,10 @@
       "tresty": 280
     },
     "Třinec": {
-      "goly": 105,
-      "obdrzene": 73,
-      "presilovky": 27,
-      "tresty": 258
+      "goly": 109,
+      "obdrzene": 78,
+      "presilovky": 28,
+      "tresty": 268
     },
     "Liberec": {
       "goly": 95,
@@ -142,17 +142,17 @@
       "presilovky": 16,
       "tresty": 296
     },
+    "Vítkovice": {
+      "goly": 73,
+      "obdrzene": 96,
+      "presilovky": 20,
+      "tresty": 269
+    },
     "Mladá Boleslav": {
       "goly": 63,
       "obdrzene": 94,
       "presilovky": 17,
       "tresty": 361
-    },
-    "Vítkovice": {
-      "goly": 68,
-      "obdrzene": 92,
-      "presilovky": 19,
-      "tresty": 265
     },
     "Olomouc": {
       "goly": 63,
