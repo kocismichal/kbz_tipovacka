@@ -1,6 +1,6 @@
 {
   "sezona": "2026/27",
-  "aktualizovano": "2026-12-26T17:30:16.234Z",
+  "aktualizovano": "2026-12-26T18:00:16.364Z",
   "zdroj": "hokej.cz",
   "zdroj_url": "https://www.hokej.cz/tipsport-extraliga/table",
   "poradi": [
@@ -21,13 +21,18 @@
     },
     {
       "tym": "České Budějovice",
-      "zapasy": 29,
+      "zapasy": 30,
       "body": 49
     },
     {
       "tym": "Plzeň",
       "zapasy": 30,
       "body": 48
+    },
+    {
+      "tym": "Karlovy Vary",
+      "zapasy": 30,
+      "body": 47
     },
     {
       "tym": "Sparta Praha",
@@ -43,11 +48,6 @@
       "tym": "Mountfield HK",
       "zapasy": 30,
       "body": 45
-    },
-    {
-      "tym": "Karlovy Vary",
-      "zapasy": 29,
-      "body": 44
     },
     {
       "tym": "Kometa Brno",
@@ -95,16 +95,22 @@
       "tresty": 253
     },
     "České Budějovice": {
-      "goly": 78,
-      "obdrzene": 80,
-      "presilovky": 26,
-      "tresty": 392
+      "goly": 80,
+      "obdrzene": 84,
+      "presilovky": 27,
+      "tresty": 402
     },
     "Plzeň": {
       "goly": 79,
       "obdrzene": 68,
       "presilovky": 17,
       "tresty": 236
+    },
+    "Karlovy Vary": {
+      "goly": 73,
+      "obdrzene": 62,
+      "presilovky": 14,
+      "tresty": 255
     },
     "Sparta Praha": {
       "goly": 84,
@@ -123,12 +129,6 @@
       "obdrzene": 72,
       "presilovky": 15,
       "tresty": 314
-    },
-    "Karlovy Vary": {
-      "goly": 69,
-      "obdrzene": 60,
-      "presilovky": 14,
-      "tresty": 249
     },
     "Kometa Brno": {
       "goly": 68,
