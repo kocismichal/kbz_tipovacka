@@ -4853,7 +4853,7 @@
   },
   {
    "datum": "2026-12-28",
-   "aktualizovano": "2026-12-28T16:30:16.015Z",
+   "aktualizovano": "2026-12-28T19:00:16.311Z",
    "poradi": [
     {
      "tym": "Pardubice",
@@ -4872,13 +4872,13 @@
     },
     {
      "tym": "České Budějovice",
-     "zapasy": 30,
-     "body": 49
+     "zapasy": 31,
+     "body": 52
     },
     {
      "tym": "Plzeň",
-     "zapasy": 30,
-     "body": 48
+     "zapasy": 31,
+     "body": 51
     },
     {
      "tym": "Karlovy Vary",
@@ -4897,7 +4897,7 @@
     },
     {
      "tym": "Mountfield HK",
-     "zapasy": 30,
+     "zapasy": 31,
      "body": 45
     },
     {
@@ -4907,18 +4907,18 @@
     },
     {
      "tym": "Litvínov",
-     "zapasy": 30,
+     "zapasy": 31,
      "body": 35
     },
     {
-     "tym": "Vítkovice",
+     "tym": "Mladá Boleslav",
      "zapasy": 31,
-     "body": 32
+     "body": 34
     },
     {
-     "tym": "Mladá Boleslav",
-     "zapasy": 30,
-     "body": 31
+     "tym": "Vítkovice",
+     "zapasy": 32,
+     "body": 32
     },
     {
      "tym": "Olomouc",
@@ -4946,16 +4946,16 @@
      "tresty": 253
     },
     "České Budějovice": {
-     "goly": 80,
-     "obdrzene": 84,
+     "goly": 85,
+     "obdrzene": 86,
      "presilovky": 27,
-     "tresty": 402
+     "tresty": 410
     },
     "Plzeň": {
-     "goly": 79,
-     "obdrzene": 68,
+     "goly": 81,
+     "obdrzene": 69,
      "presilovky": 17,
-     "tresty": 236
+     "tresty": 240
     },
     "Karlovy Vary": {
      "goly": 73,
@@ -4976,10 +4976,10 @@
      "tresty": 345
     },
     "Mountfield HK": {
-     "goly": 79,
-     "obdrzene": 72,
+     "goly": 80,
+     "obdrzene": 74,
      "presilovky": 15,
-     "tresty": 314
+     "tresty": 318
     },
     "Kometa Brno": {
      "goly": 70,
@@ -4988,22 +4988,22 @@
      "tresty": 232
     },
     "Litvínov": {
-     "goly": 61,
-     "obdrzene": 87,
-     "presilovky": 16,
-     "tresty": 296
+     "goly": 63,
+     "obdrzene": 92,
+     "presilovky": 17,
+     "tresty": 316
+    },
+    "Mladá Boleslav": {
+     "goly": 66,
+     "obdrzene": 94,
+     "presilovky": 17,
+     "tresty": 369
     },
     "Vítkovice": {
      "goly": 73,
-     "obdrzene": 95,
+     "obdrzene": 98,
      "presilovky": 20,
-     "tresty": 269
-    },
-    "Mladá Boleslav": {
-     "goly": 63,
-     "obdrzene": 94,
-     "presilovky": 17,
-     "tresty": 361
+     "tresty": 271
     },
     "Olomouc": {
      "goly": 64,
