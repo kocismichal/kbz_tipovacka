@@ -1,6 +1,6 @@
 {
   "sezona": "2026/27",
-  "aktualizovano": "2026-12-26T18:30:16.182Z",
+  "aktualizovano": "2026-12-28T16:30:16.015Z",
   "zdroj": "hokej.cz",
   "zdroj_url": "https://www.hokej.cz/tipsport-extraliga/table",
   "poradi": [
@@ -51,8 +51,8 @@
     },
     {
       "tym": "Kometa Brno",
-      "zapasy": 28,
-      "body": 37
+      "zapasy": 29,
+      "body": 39
     },
     {
       "tym": "Litvínov",
@@ -71,8 +71,8 @@
     },
     {
       "tym": "Olomouc",
-      "zapasy": 29,
-      "body": 29
+      "zapasy": 30,
+      "body": 30
     }
   ],
   "statistiky": {
@@ -83,7 +83,7 @@
       "tresty": 280
     },
     "Třinec": {
-      "goly": 109,
+      "goly": 108,
       "obdrzene": 78,
       "presilovky": 28,
       "tresty": 268
@@ -131,10 +131,10 @@
       "tresty": 314
     },
     "Kometa Brno": {
-      "goly": 68,
-      "obdrzene": 77,
+      "goly": 70,
+      "obdrzene": 78,
       "presilovky": 7,
-      "tresty": 226
+      "tresty": 232
     },
     "Litvínov": {
       "goly": 61,
@@ -144,7 +144,7 @@
     },
     "Vítkovice": {
       "goly": 73,
-      "obdrzene": 96,
+      "obdrzene": 95,
       "presilovky": 20,
       "tresty": 269
     },
@@ -155,10 +155,10 @@
       "tresty": 361
     },
     "Olomouc": {
-      "goly": 63,
-      "obdrzene": 91,
-      "presilovky": 17,
-      "tresty": 325
+      "goly": 64,
+      "obdrzene": 93,
+      "presilovky": 18,
+      "tresty": 329
     }
   }
 }
