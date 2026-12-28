@@ -1,12 +1,12 @@
 {
   "sezona": "2026/27",
-  "aktualizovano": "2026-12-28T19:00:16.311Z",
+  "aktualizovano": "2026-12-28T19:30:16.058Z",
   "zdroj": "hokej.cz",
   "zdroj_url": "https://www.hokej.cz/tipsport-extraliga/table",
   "poradi": [
     {
       "tym": "Pardubice",
-      "zapasy": 30,
+      "zapasy": 31,
       "body": 68
     },
     {
@@ -30,14 +30,14 @@
       "body": 51
     },
     {
-      "tym": "Karlovy Vary",
-      "zapasy": 30,
-      "body": 47
+      "tym": "Sparta Praha",
+      "zapasy": 31,
+      "body": 49
     },
     {
-      "tym": "Sparta Praha",
-      "zapasy": 30,
-      "body": 46
+      "tym": "Karlovy Vary",
+      "zapasy": 31,
+      "body": 47
     },
     {
       "tym": "Kladno",
@@ -51,8 +51,8 @@
     },
     {
       "tym": "Kometa Brno",
-      "zapasy": 29,
-      "body": 39
+      "zapasy": 30,
+      "body": 42
     },
     {
       "tym": "Litvínov",
@@ -77,10 +77,10 @@
   ],
   "statistiky": {
     "Pardubice": {
-      "goly": 111,
-      "obdrzene": 68,
-      "presilovky": 31,
-      "tresty": 280
+      "goly": 113,
+      "obdrzene": 73,
+      "presilovky": 32,
+      "tresty": 288
     },
     "Třinec": {
       "goly": 108,
@@ -106,17 +106,17 @@
       "presilovky": 17,
       "tresty": 240
     },
-    "Karlovy Vary": {
-      "goly": 73,
-      "obdrzene": 62,
-      "presilovky": 14,
-      "tresty": 255
-    },
     "Sparta Praha": {
-      "goly": 84,
-      "obdrzene": 75,
-      "presilovky": 21,
-      "tresty": 347
+      "goly": 88,
+      "obdrzene": 76,
+      "presilovky": 22,
+      "tresty": 349
+    },
+    "Karlovy Vary": {
+      "goly": 74,
+      "obdrzene": 66,
+      "presilovky": 14,
+      "tresty": 259
     },
     "Kladno": {
       "goly": 78,
@@ -131,10 +131,10 @@
       "tresty": 318
     },
     "Kometa Brno": {
-      "goly": 70,
-      "obdrzene": 78,
-      "presilovky": 7,
-      "tresty": 232
+      "goly": 75,
+      "obdrzene": 80,
+      "presilovky": 8,
+      "tresty": 234
     },
     "Litvínov": {
       "goly": 63,
